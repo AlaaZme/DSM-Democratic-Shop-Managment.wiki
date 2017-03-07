@@ -22,5 +22,9 @@ zohdi khaskia - zohdikh <a href="https://github.com/zohdikh"><br>
 The client is a non-profit organization called: "bshutaf- cooprative shop".
 ## Project initiator
   Azreli college of engineering 
-## communication
+## Team values
+1.A <br>
+2.B<br>
+3.C<br>
+## Communication
 communication between members  via gitter. <br> welcome to join chat room @  [![Join the chat at https://gitter.im/jce-il/project-template](https://badges.gitter.im/jce-il/project-template.svg)](https://gitter.im/jce-il/DSM)
