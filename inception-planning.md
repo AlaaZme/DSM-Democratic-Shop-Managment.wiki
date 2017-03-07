@@ -40,6 +40,6 @@ git/github
 #Coding Convention
 we will be using the google code convention .
 # Diagram
-![](https://www.dropbox.com/s/a3okmcjf3whwj3n/project1.png?dl=0)
+![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/uml.jpg)
  
 
