@@ -1,0 +1,46 @@
+# Process
+The application will be developed in an agile(scrum) software development process.that includes releases after each sprint.
+# General Features List
+
+- create DB that includes workers & products info
+- view all products and prices (2 tables 1 for management 1 for the clients)
+- create weekly/monthly Work schedule.
+- initiate communication between organizations members  (push msgs)
+- connect to discourse platform  
+- the online shop and payment system 
+- map & locations for devilry system 
+ 
+# initial planning & assessment 
+- meeting with the client to  - finalize the requirements
+- team members meeting to choose - coding language , development environment, general DB design,distribution,
+select preferred missions for each member.  
+- make sure all team members aware of the technologies used in development
+- manage the sprints by importance and relevance for the release (very important).
+- release sprint get evaluation from client (changes if needed) - iterations till the project is done  .
+
+# Risks
+- ###lack of experience :
+ in development environment -  team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience 
+ 
+- ###team Collaboration 
+: before starting a sprint will do a fast members meeting and divide the missions according to preference and skill.
+
+- ###bigger project then expected (Limited time) : 
+in the meeting with the client we will discuss project's Priorities
+and develop in release cycles (the client will have a release, with the desired Priorities) 
+so the less important elements will be missed.
+
+##Development & Tools & Deployment
+###Undetermined (not final)
+angular2 , udemy , HTML , css , javascript .
+## distribution
+heroku
+#version control
+git/github 
+#Coding Convention
+we will be using the google code convention .
+# Diagram
+
+
+ 
+
