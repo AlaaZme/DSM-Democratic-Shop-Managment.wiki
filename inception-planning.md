@@ -32,6 +32,7 @@ so the less important elements will be missed.
 
 ##Development & Tools & Deployment
 ###Undetermined (not final)
+Mongo DB / SQL / DBMS , java .
 angular2 , udemy , HTML , css , javascript .
 ## distribution
 heroku
