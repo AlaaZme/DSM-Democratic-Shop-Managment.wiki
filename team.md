@@ -22,9 +22,18 @@ zohdi khaskia - zohdikh <a href="https://github.com/zohdikh"><br>
 The client is a non-profit organization called: "bshutaf- cooprative shop".
 ## Project initiator
   Azreli college of engineering 
-## Team values
-1.A <br>
-2.B<br>
-3.C<br>
-## Communication
+# Team values
+###1. Simplicity:
+ We will do what is needed and asked for, but no more. This will maximize the value created for the investment made to date. We will take small simple steps to our goal and mitigate failures as they happen. We will create something we are proud of and maintain it long term for reasonable costs. 
+
+### 2. Communication:
+ Everyone is part of the team and we communicate face to face daily. We will work together on everything from requirements to code. We will create the best solution to our problem that we can together.
+
+### 3. Feedback: 
+We will take every iteration commitment seriously by delivering working software. We demonstrate our software early and often then listen carefully and make any changes needed. We will talk about the project and adapt our process to it, not the other way around.
+
+### 4.Respect: 
+Everyone gives and feels the respect they deserve as a valued team member. Everyone contributes value even if it's simply enthusiasm. Developers respect the expertise of the customers and vice versa. Management respects our right to accept responsibility and receive authority over our own work. <br>
+
+# Communication
 communication between members  via gitter. <br> welcome to join chat room @  [![Join the chat at https://gitter.im/jce-il/project-template](https://badges.gitter.im/jce-il/project-template.svg)](https://gitter.im/jce-il/DSM)
