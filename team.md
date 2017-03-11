@@ -22,11 +22,16 @@ All team members  are from different location, different skills , different ages
 2 team memebrs lived and raised in the north, 2 team members lived and raised in east jerusalem , 1 member lived in several location, we **all** studied in different schools (American, Greek, Arabic,Jewish , public ,private ).
 ### skills &  experiences
 every team member contributes a different skill &  experience such as [DB, web design , SP applications, android , java , linux/windows , photoshop , server side programming] and non-programming skills such as [leadership ,enthusiasm, humor, 
-Raise morale] which combined with team effort makes this team:  as **one unit**
-## Client
-The client is a non-profit organization called: "bshutaf" & is a - cooprative shop (all their workers are volunteers).
-## Project initiator
-  Azreli college of engineering 
+Raise morale] when combined with team effort makes this team:  as **one unit**
+# Client
+The client is a non-profit organization called: "bshutaf" <br>
+ is a - cooprative supermarket -main goal is to lower the price tag of food (Cost of living  *in general) <br>
+ (all the supermarket employees are volunteers and members in the origination ).
+
+# Project initiator
+ (stack holders)
+  - Azreli college of engineering  <br>
+
 # Team values
 ###1. Simplicity:
  We will do what is needed and asked for, but no more. This will maximize the value created for the investment made to date. We will take small simple steps to our goal and mitigate failures as they happen. We will create something we are proud of, but wont be maintaining  it. 
