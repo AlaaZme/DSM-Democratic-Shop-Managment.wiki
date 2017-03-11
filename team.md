@@ -17,23 +17,29 @@ ahmad sabbah - ahmadsb   &emsp;&emsp;&emsp;   khalid khaskia - KhalidKhaskia
 zohdi khaskia - zohdikh <a href="https://github.com/zohdikh"><br>
 <img src="https://avatars2.githubusercontent.com/u/25413994?v=3&s=460" alt="zhd" width="120" height="120"></a><br>
 ## Diversity
- All teams members are  from different location, different ages , different skills. We have khaled is currently a fourth year student who is good at making android applications,ala and mustafa are good in making single page web applications,ahmad is good at web design,zogde is good at database.All of us are different in age so mustafa is 21 years old ahmad is 23 ala is 26.We are also from different locations mustafa,ala and ahmad are from jerusalem zohde and khaled are from the north
+All team members from are from different location, different skills , different ages(range 21-26) , different experiences 
+### education & location
+2 team memebrs lived and raised in the north, 2 team members lived and raised in east jerusalem , 1 member lived in several location, we **all** studied in different schools (american , jewish , arabic , public ,private ).
+### skills &  experiences
+every team member contributes a different skill &  experience like [DB, web desigen , SP applications, android , java , linux/windows , photoshop , server side programming] and not programing skill such as [leadership ,enthusiasm, humor, 
+Raise morale] which together with team effort makes this team as 1 unit
 ## Client
-The client is a non-profit organization called: "bshutaf- cooprative shop".
+The client is a non-profit organization called: "bshutaf" & is a - cooprative shop (all their workers are volunteers).
 ## Project initiator
   Azreli college of engineering 
 # Team values
 ###1. Simplicity:
- We will do what is needed and asked for, but no more. This will maximize the value created for the investment made to date. We will take small simple steps to our goal and mitigate failures as they happen. We will create something we are proud of and maintain it long term for reasonable costs. 
+ We will do what is needed and asked for, but no more. This will maximize the value created for the investment made to date. We will take small simple steps to our goal and mitigate failures as they happen. We will create something we are proud of, but wont be maintaining  it. 
 
 ### 2. Communication:
- Everyone is part of the team and we communicate face to face daily. We will work together on everything from requirements to code. We will create the best solution to our problem that we can together.
+ Everyone is part of the team, we communicate face to face daily(college),and via gitter chat when needed.
+we shouldn't ignore messages from our peers, and will work together on everything from requirements to code. We will create the best possible solution in team effort.
 
 ### 3. Feedback: 
-We will take every iteration commitment seriously by delivering working software. We demonstrate our software early and often then listen carefully and make any changes needed. We will talk about the project and adapt our process to it, not the other way around.
+We will take every iteration commitment seriously by delivering working software. We demonstrate our software early and often then listen carefully and make any changes needed. We will talk about the project and adapt our process to it, not the other way around.& dont be shy to give positive feedback to your peers :).
 
 ### 4.Respect: 
-Everyone gives and feels the respect they deserve as a valued team member. Everyone contributes value even if it's simply enthusiasm. Developers respect the expertise of the customers and vice versa. Management respects our right to accept responsibility and receive authority over our own work. <br>
+Everyone gives and feels the respect they deserve as a valued team member. Everyone contributes value even if it's simply enthusiasm. Developers respect the expertise of the customers and vice versa. 
 
 # Communication
 communication between members  via gitter. <br> welcome to join chat room @  [![Join the chat at https://gitter.im/jce-il/project-template](https://badges.gitter.im/jce-il/project-template.svg)](https://gitter.im/jce-il/DSM)
