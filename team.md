@@ -17,7 +17,7 @@ ahmad sabbah - ahmadsb   &emsp;&emsp;&emsp;   khalid khaskia - KhalidKhaskia
 zohdi khaskia - zohdikh <a href="https://github.com/zohdikh"><br>
 <img src="https://avatars2.githubusercontent.com/u/25413994?v=3&s=460" alt="zhd" width="120" height="120"></a><br>
 ## Diversity
- All teams members are  from different location, different ages , different skills.
+ All teams members are  from different location, different ages , different skills. We have khaled is currently a fourth year student who is good at making android applications,ala and mustafa are good in making single page web applications,ahmad is good at web design,zogde is good at database.All of us are different in age so mustafa is 21 years old ahmad is 23 ala is 26.We are also from different locations mustafa,ala and ahmad are from jerusalem zohde and khaled are from the north
 ## Client
 The client is a non-profit organization called: "bshutaf- cooprative shop".
 ## Project initiator
