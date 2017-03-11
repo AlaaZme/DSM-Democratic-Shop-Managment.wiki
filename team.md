@@ -19,10 +19,10 @@ zohdi khaskia - zohdikh <a href="https://github.com/zohdikh"><br>
 # Diversity
 All team members from are from different location, different skills , different ages(range 21-26) , different experiences 
 ### education & location
-2 team memebrs lived and raised in the north, 2 team members lived and raised in east jerusalem , 1 member lived in several location, we **all** studied in different schools (american , jewish , arabic , public ,private ).
+2 team memebrs lived and raised in the north, 2 team members lived and raised in east jerusalem , 1 member lived in several location, we **all** studied in different schools (American, Greek, Arabic,Jewish , public ,private ).
 ### skills &  experiences
-every team member contributes a different skill &  experience like [DB, web desigen , SP applications, android , java , linux/windows , photoshop , server side programming] and not programing skill such as [leadership ,enthusiasm, humor, 
-Raise morale] which together with team effort makes this team as 1 unit
+every team member contributes a different skill &  experience such as [DB, web design , SP applications, android , java , linux/windows , photoshop , server side programming] and non-programming skills such as [leadership ,enthusiasm, humor, 
+Raise morale] which combined with team effort makes this team:  as **one unit**
 ## Client
 The client is a non-profit organization called: "bshutaf" & is a - cooprative shop (all their workers are volunteers).
 ## Project initiator
