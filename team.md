@@ -17,7 +17,7 @@ ahmad sabbah - ahmadsb   &emsp;&emsp;&emsp;   khalid khaskia - KhalidKhaskia
 zohdi khaskia - zohdikh <a href="https://github.com/zohdikh"><br>
 <img src="https://avatars2.githubusercontent.com/u/25413994?v=3&s=460" alt="zhd" width="120" height="120"></a><br>
 # Diversity
-All team members from are from different location, different skills , different ages(range 21-26) , different experiences 
+All team members  are from different location, different skills , different ages(range 21-26) , different experiences 
 ### education & location
 2 team memebrs lived and raised in the north, 2 team members lived and raised in east jerusalem , 1 member lived in several location, we **all** studied in different schools (American, Greek, Arabic,Jewish , public ,private ).
 ### skills &  experiences
