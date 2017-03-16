@@ -19,26 +19,26 @@ select preferred missions for each member.
 - release sprint get evaluation from client (changes if needed) - iterations till the project is done  .
 
 # Risks
-- ###lack of experience :
+- ### lack of experience :
  in development environment -  team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience 
  
-- ###team Collaboration 
+- ### team Collaboration 
 : before starting a sprint will do a fast members meeting and divide the missions according to preference and skill.
 
-- ###bigger project then expected (Limited time) : 
+- ### bigger project then expected (Limited time) : 
 in the meeting with the client we will discuss project's Priorities
 and develop in release cycles (the client will have a release, with the desired Priorities) 
 so the less important elements will be missed.
 
-##Development & Tools & Deployment
-###Undetermined (not final)
+## Development & Tools & Deployment
+### Undetermined (not final)
 Mongo DB / DBMS , java . <br>
 angular2 , udemy , HTML , css , javascript .
 ## distribution
 heroku
-#version control
+# version control
 git/github 
-#Coding Convention
+# Coding Convention
 we will be using the google code convention .
 # Diagram
 ![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/uml.jpg)
