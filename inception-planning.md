@@ -31,9 +31,10 @@ and develop in release cycles (the client will have a release, with the desired 
 so the less important elements will be missed.
 
 ## Development & Tools & Deployment
-### Undetermined (not final)
-Mongo DB / DBMS , java . <br>
-angular2 , udemy , HTML , css , javascript .
+Mongo DB <br>
+angular2 ,ionic , HTML , css , javascript .<br>
+visual code
+
 ## distribution
 heroku
 # version control
