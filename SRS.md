@@ -7,5 +7,5 @@
 [link to prototype ](https://drive.google.com/open?id=0B_XSkcez-hlYeG82cnVidTZqeGs)
 
 
-### working func - sent to client for feedback.
+### working functionality
 [link to view](https://drive.google.com/open?id=0B_XSkcez-hlYam9mbTlmLUp3d28)
