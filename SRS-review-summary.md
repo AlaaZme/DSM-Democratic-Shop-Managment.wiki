@@ -2,7 +2,8 @@
 # DSM - SRS review summary
 
 The SRS review summary should contain the following:
-* Project name.
+* ## Beshutaf - DSM
+
 * Problems that came up with the SRS itself
 
 | # | Issue |
