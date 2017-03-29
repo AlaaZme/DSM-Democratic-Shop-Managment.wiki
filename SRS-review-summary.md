@@ -13,6 +13,21 @@
 | 4 |    workers schedule | individual or complete  schedule     |
 
 
+ ## client's requirements mail 
+
+1)  הזדהות: משתמש מנהל יוכל ליצור חשבון למשתמש חדש, פרטי משתמש יכילו: שם, אימייל וטלפון.
+אפשרות ליצור חשבונות מתוך קובץ בפורמט csv או ג'סון
+2) האפליקציה צריכה להכיל לינק לדיסקורס (הפורום שלנו)
+3) האפליקציה צריכה להכיל דף קשר של כל החברים (שם טלפון ואימייל)
+4)  האפליקציה צריכה להכיל לינק ללוח תורנויות
+5)האפליקציה צריכה לספק ממשק REST, כך שנוכל לגשת דרך אפליקציות אחרות
+6) שפת פיתוח לצד שרת: python Django  -> we discussed it with client and went with node-js
+7) שפת פיתוח לצד לקוח: ionic  אם אתה רוצה לבנות אפליקציה היברידית (לדפדפן ולטלפון) או ב java לאנדרואיד.
+האפליקציה צריכה ליהיות ניתן להורדה בפורמט apk
+8) אפשרות לשליחת התראה כללית לכל המשתמשים
+
+
+
 * ### Team members assignments - 
 
 | # | Task | Assigned to | Status |
@@ -40,4 +55,3 @@ its not an easy language but thanks to all contributes to (npm) lib makes coding
    during our programming we figured it was a Wise decision, it is pretty simple and convenient to work with mongo and nodejs while synchronizing (data) using nodejs schemes. found lot of helpful libraries and documentation (open source)
     
   
-       
