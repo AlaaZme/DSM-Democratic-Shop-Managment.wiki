@@ -6,7 +6,8 @@
 
 | # | Issue |  came up solutions   |
 |---|-------|-----|
-| 1 | how to determine the wanted facebook/discourse  posts  |
+| 0 |    language to be used     |  hebrew english|
+| 1 | how to determine the wanted facebook/discourse  posts  |  by likes/ comments     |
 | 2 |    Volunteers contact list | from Volunteers DB or other source   |
 | 3 |    workers schedule | include a link or built in    |
 | 4 |    workers schedule | individual or complete  schedule     |
