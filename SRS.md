@@ -1,3 +1,7 @@
+
+
+
+![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/imageedit_14_6936051189.gif)
 # SRS page
 ### Software Requirements Specification
 [Software Specification Requirements](https://docs.google.com/document/d/1LHLvNnfjLsMfGd6BpW2903WC87Vkf_V1GVb_p7NjqNs/edit?usp=sharing)
