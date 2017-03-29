@@ -1,17 +1,18 @@
 ![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/imageedit_14_6936051189.gif)
 # DSM - SRS review summary
 
-The SRS review summary should contain the following:
-* ## Beshutaf - DSM
 
-* Problems that came up with the SRS itself
+* ## Beshutaf - DSM
 
 | # | Issue |
 |---|-------|
-| 1 | ...   |
-| 2 |       |
+| 1 | how to determine the wanted facebook/discourse  posts  |
+| 2 |    Volunteers contact list - from Volunteers DB or other source   |
+| 3 |    workers schedule - include a link or built in    |
+| 4 |    workers schedule - individual or complete  schedule     |
 
-## Team members assignments 
+
+## Team members assignments - 
 
 | # | Task | Assigned to | Status |
 |---|------|-------------|--------|
