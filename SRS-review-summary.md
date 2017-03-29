@@ -11,10 +11,15 @@ The SRS review summary should contain the following:
 | 1 | ...   |
 | 2 |       |
 
-Tasks following the SRS review
-(alternatively you can open issues at github and label them with SRS, we will soon learn about that)
+## Team members assignments 
 
 | # | Task | Assigned to | Status |
 |---|------|-------------|--------|
-| 1 |      |             |        |
-| 2 |      |             |        |
+| 0 | rest api     |   all          | in pogress all must be in sync         |
+| 1 |login /create/edit  user     |  Alaa Daoud            | in progress       |
+| 2 | push notification     |   Alaa Daoud        | to be started      |
+| 3 | suggest product /products list     | mustafa abu dalu         | in progress       |
+| 4 | view employees      |   Zohdi khaskia          |to be started      |
+| 5 | view schedule     |   khaled khaskia         | to be started        |
+| 6 | DB managment    |  Alaa Daoud & Mustafa abu dalu          | in progress         |
+| 7 |facebook discourse   |  ahmad sabbah        | to be started      |
