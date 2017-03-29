@@ -2,7 +2,7 @@
 # DSM - SRS review summary
 
 
-* ## Beshutaf - DSM
+* ### issues came up during the SRS
 
 | # | Issue |  came up solutions   |
 |---|-------|-----|
@@ -12,7 +12,7 @@
 | 4 |    workers schedule | individual or complete  schedule     |
 
 
-## Team members assignments - 
+* ### Team members assignments - 
 
 | # | Task | Assigned to | Status |
 |---|------|-------------|--------|
