@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/imageedit_14_6936051189.gif)
 # Process
 The application will be developed in an agile(scrum) software development process.that includes releases after each sprint.
 # General Features List
