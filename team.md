@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/imageedit_14_6936051189.gif)
 # Developers
 Alaa Daoud - AlaaZme         &emsp;&emsp;&emsp; &emsp;         mustafa abu dalu - mustafa12332 
 <a href="https://github.com/AlaaZme"><br>
