@@ -27,12 +27,13 @@ select preferred missions for each member.
 | 2 |   Learning to work with ionic  |      4 days       |        
 | 3 |    Initial Design and Documentation   |       3 days      |        
 | 4 |    Initial prototype   |    4 days         |        
-| 5 |    Creating Server & DB    |     7 days        |        
-| - |  Loop---    |     ----        |        
-| 6 | iteration duration (23-4 till - 14-6) (4 iterations)  |   14 days      |        
-| 7 |  Validate and Test release by feedback  |   3 days        |        
+| 5 |    Creating Server & DB    |     7 days        |    
+| 6 |   GUI for product (no func-[after prototype feedback] itr0    |     10 days        |      
+| - |  Loop-- (23-4 till - 14-6)    |     ----        |        
+| 7 | iteration duration (3-4 iterations)   |   14 days      |        
+| 8 |  Test release send for feedback/changes |   3 days        |        
 | - |  go to loop    |     ----        |  
-| 8 |   Finalize product - last changes if needed (last iteration)   |     14 days      |        
+| 9 |   Finalize product - last changes if needed (last iteration)   |     14 days      |        
 # Risks
 - ### lack of experience :
  in development environment -  team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience 
