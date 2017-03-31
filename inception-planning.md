@@ -47,9 +47,9 @@ and develop in release cycles (the client will have a release, with the desired 
 so the less important elements will be missed.
 
 ## Development & Tools & Deployment
-Mongo DB <br>
-angular2 ,ionic , HTML , css , javascript .<br>
-visual code
+- angular2 ,ionic2, (html,css,TypeScript)--**[visual code]**   <br>
+- Server Side - Node JavaScript (deployment) heroku --**[Postman]**<br>
+- DataBase - Mongo DB - (deployment) mLabs --**[Robomongo]** <br> 
 
 ## distribution
 heroku
