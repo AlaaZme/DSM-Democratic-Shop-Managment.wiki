@@ -19,6 +19,20 @@ select preferred missions for each member.
 - manage the sprints by importance and relevance for the release (very important).
 - release sprint get evaluation from client (changes if needed) - iterations till the project is done  .
 
+# Time Schedule
+ 
+| # | Task |  Evaluated Duration |
+|---|------|---------------------|
+| 1 |  Initial Requirements according to client     |   2 days       |         
+| 2 |   Learning to work with ionic  |      4 days       |        
+| 3 |    Initial Design and Documentation   |       3 days      |        
+| 4 |    Initial prototype   |    4 days         |        
+| 5 |    Creating Server & DB    |     7 days        |        
+| - |  Loop---    |     ----        |        
+| 6 | iteration duration (23-4 till - 14-6) (4 iterations)  |   14 days      |        
+| 7 |  Validate and Test release by feedback  |   3 days        |        
+| - |  go to loop    |     ----        |  
+| 8 |   Finalize product - last changes if needed (last iteration)   |     14 days      |        
 # Risks
 - ### lack of experience :
  in development environment -  team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience 
