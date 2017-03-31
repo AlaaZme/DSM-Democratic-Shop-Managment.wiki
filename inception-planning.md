@@ -20,7 +20,8 @@ select preferred missions for each member.
 - release sprint get evaluation from client (changes if needed) - iterations till the project is done  .
 
 # Time Schedule
- 
+ - $ current status    
+
 | # | Task |  Evaluated Duration |
 |---|------|---------------------|
 | 1 |  Initial Requirements according to client     |   2 days       |         
@@ -28,7 +29,7 @@ select preferred missions for each member.
 | 3 |    Initial Design and Documentation   |       3 days      |        
 | 4 |    Initial prototype   |    4 days         |        
 | 5 |    Creating Server & DB    |     7 days        |    
-| 6 |   GUI for product (no func-[after prototype feedback] itr0    |     10 days        |      
+| $ 6 |   GUI for product (no func-[after prototype feedback] itr0    |     10 days        |      
 | - |  Loop-- (23-4 till - 14-6)    |     ----        |        
 | 7 | iteration duration (3-4 iterations)   |   14 days      |        
 | 8 |  Test release send for feedback/changes (team's tester!!) |   3 days        |        
