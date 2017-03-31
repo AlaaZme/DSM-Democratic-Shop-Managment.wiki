@@ -33,7 +33,7 @@ select preferred missions for each member.
 | 7 |GUI for product (no func-[after prototype feedback] itr0    |     10 days        |      
 | - |Loop-- (23-4 till - 14-6)    |     ----        |        
 | 8 |iteration duration (3-4 iterations)   |   14 days      |        
-| 9 |Test release send for feedback/changes (team's tester!!) |   3 days        |        
+| 9 |Test release send for feedback/changes (current itr tester!!) |   3 days        |        
 | - | go to loop    |     ----        |  
 | 10 |   Finalize product - last changes if needed (last iteration)   |     14 days      |        
 # Risks
