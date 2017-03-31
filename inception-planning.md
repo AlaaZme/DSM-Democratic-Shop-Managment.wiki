@@ -30,12 +30,14 @@ select preferred missions for each member.
 | 4 |    Initial prototype   |    4 days         |        
 | 5 |    Creating Server & DB    |     7 days        |   
 |$ 6 |final Design  - Documentation & graphs [after prototype feedback]     |     5 days        |     
-| 7 |GUI for product (no func-[after prototype feedback] itr0    |     10 days        |      
-| - |Loop-- (23-4 till - 14-6)    |     ----        |        
-| 8 |iteration duration (3-4 iterations)   |   14 days      |        
-| 9 |Test release send for feedback/changes (current itr tester!!) |   3 days        |        
+| 7 |GUI for product (no func-[after prototype feedback] itr0    |     10 days        |   
+| 8 | final Design  feedback and changes  23/4  |    review  5 days        |      
+| - |Loop-- (1-5 till - 14-6)    |     ----        |        
+| 9 |iteration duration (4 iterations)   |   12 days      |        
+| 10 |Test release send for feedback/changes (current itr tester!!) |   3 days        |        
 | - | go to loop    |     ----        |  
-| 10 |   Finalize product - last changes if needed (last iteration)   |     14 days      |        
+| 11 |   Finalize product - last changes if needed (last iteration)   |     14 days      |   
+| 12 |   Product Lunch   |     1 day     |       
 # Risks
 - ### lack of experience :
  in development environment -  team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience 
