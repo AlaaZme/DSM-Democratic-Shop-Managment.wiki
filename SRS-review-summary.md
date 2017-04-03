@@ -6,11 +6,12 @@
 
 | # | Issue |  came up solutions   |
 |---|-------|-----|
-| 0 |    language to be used     |  hebrew english|
-| 1 | how to determine the wanted facebook/discourse  posts  |  by likes/ comments     |
-| 2 |    Volunteers contact list | from Volunteers DB or other source   |
-| 3 |    workers schedule | include a link or built in    |
-| 4 |    workers schedule | individual or complete  schedule     |
+| 0 |    language to be used     |  english|
+| 1 | determine  facebook posts  |  by admins choice     |
+| 2 |    Volunteers contact list | from Volunteer's DB  |
+| 3 |    volunteers schedule | include a link     |
+| 4 |    different authentications  | shift manager / supplier|
+| 5 |    discourse  | only a link|
 
 
  ## client's requirements mail 
@@ -40,6 +41,8 @@
 
 5)אפשרות להציג את ההצעות על פי תאריך, סטטוס, שם חבר שהעלה, כמות הצבעות וכו
 
+### team meeting & SRS review summary 
+[Google Docs link](https://drive.google.com/open?id=0B_XSkcez-hlYS2R0d0VsOGJNNWs)
 
 * ### Team members assignments - 
 
@@ -47,13 +50,14 @@
 |---|------|-------------|--------|
 | 0 | rest api     |   all          | in pogress all must be in sync         |
 | 1 |login /create/edit  user     |  Alaa Daoud            | in progress       |
-| 2 | push notification     |   Alaa Daoud        | to be started      |
-| 3 | suggest product /products list     | mustafa abu dalu         | in progress       |
+| 2 | suggest product /products list     | mustafa abu dalu         | in progress       |
+| 3 | push notification     |  Zohdi khaskia       | to be started      |
 | 4 | view employees      |   Zohdi khaskia          |to be started      |
 | 5 | view schedule     |   khaled khaskia         | to be started        |
-| 6 | DB managment    |  Alaa Daoud & Mustafa abu dalu          | in progress         |
-| 7 |facebook discourse   |  ahmad sabbah        | to be started      |
-
+| 6 | DB managment & server    |  Alaa Daoud &    Mustafa abu dalu          | in progress         |
+| 7 |facebook posts   |  ahmad sabbah        | to be started      |
+| 8 | discourse link   |  ahmad sabbah        | to be started      |
+| 9 |Design   |  khaled khaskia      | to be started      |
 
  * ### Technological experience with prototype. 
 - **ionic 2** -the prototype was built mainly using the technology that is going to be used in the final product,
