@@ -67,4 +67,4 @@ Build Debug Version (.apk) : need to have android studio(android) / Swift IOS (M
 ## Meeting Summaries
 [Google Docs link](https://drive.google.com/open?id=0B_XSkcez-hlYS2R0d0VsOGJNNWs)
 
-## Next [[Iter1-MVP-XXX]] Planning
+## Next [Iter1-MVP](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1)
