@@ -1,1 +1,13 @@
-[inception](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/inception-planning)
+- [Home](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki)
+- [Team Page](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/team)
+
+- Planning                         
+      &emsp;   - [inception](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/inception-planning)<br>
+    &emsp;    -  [SRS Documents](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SRS)<br>
+      &emsp;&emsp;&emsp;                - [SRS Review summary](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SRS-review-summary)<br>
+ &emsp;    -  [SDS Documents](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS)<br>
+- User Manuals <br>
+    &emsp;   - [User Manual](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/user-manual)<br>
+- Iterations <br>
+         &emsp;   - [ZFR itr0](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/ZFR-itr0)<br>
+       &emsp;   - [MVP itr1](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1)<br>
