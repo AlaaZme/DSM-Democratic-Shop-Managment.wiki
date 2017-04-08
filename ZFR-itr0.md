@@ -30,6 +30,7 @@
 14. As an Admin i can send a push notification to all the Volunteers.
 
 ## prototype progress 
+#### [Download apk file](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/android-debug.apk) (click on download)
 The prototype the prototype was built mainly using the technology that is going to be used in the final product, mainly to have our hands down on the programming language and environment that will used,the language we will be using is ionic2 its derived from angular2 but simpler - the main routing in the language is mainly between pages and not components which makes it easier than regular angular 2 (main routing is components) in addition it support ios / andriod platforms. instead of writing two separate codes, lot of documentation and ready components can be found in the ionic 2 official site which makes this language very suitable for our application.
 Prototype status:
 #### Already released an apk file that consists 
