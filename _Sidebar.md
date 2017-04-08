@@ -1,1 +1,1 @@
-a
+[inception](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/inception-planning)
