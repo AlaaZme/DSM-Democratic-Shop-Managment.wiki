@@ -9,7 +9,7 @@
       &emsp;&emsp;&emsp;                - [SDS Review summary](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS-review-summary)<br>
 - User Manuals <br>
     &emsp;   - [User Manual](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/user-manual)<br>
-   &emsp;   - [Developers Guide](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/user-manual)<br>
+   &emsp;   - [Developers Manual](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/Developers-Manual)<br>
 - Iterations <br>
          &emsp;   - [ZFR itr0](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/ZFR-itr0)<br>
        &emsp;   - [MVP itr1](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1)<br>
