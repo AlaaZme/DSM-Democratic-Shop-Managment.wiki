@@ -10,6 +10,7 @@
 ## Task Management
 * [Product Backlog](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?utf8=%E2%9C%93&q=label%3ABacklog%20is%3AOpen%20)
 * [Product open issues](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?q=is%3Aissue+is%3Aopen)
+*  [Bug Report](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?utf8=%E2%9C%93&q=label%3Abug%20is%3AOpen%20)
 * [Project Board link](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/projects/1)
 #### Total Estimation - 23/04/2017
 ### User Stories 
