@@ -1,5 +1,11 @@
 ![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/imageedit_14_6936051189.gif)
 
+# Developers Manual
+## Task Management
+* [Product Backlog](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?utf8=%E2%9C%93&q=label%3ABacklog%20is%3AOpen%20)
+* [Product open issues](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?q=is%3Aissue+is%3Aopen)
+*  [Bug Report](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?utf8=%E2%9C%93&q=label%3Abug%20is%3AOpen%20)
+* [Project Board link](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/projects/1)
 
 •	If a bug was discovered please report it to us: use AlaaZme1@live.com or open a bug issue or message us in gitter chat (link in the main README) and we will take care of it.
 
