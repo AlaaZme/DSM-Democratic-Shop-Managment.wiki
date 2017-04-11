@@ -7,6 +7,7 @@
 *  [Bug Report](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?utf8=%E2%9C%93&q=label%3Abug%20is%3AOpen%20)
 * [Project Board link](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/projects/1)
 
+## Documention
 •	If a bug was discovered please report it to us: use AlaaZme1@live.com or open a bug issue or message us in gitter chat (link in the main README) and we will take care of it.
 
 •	We are using github for version control (doing the best we can to keep it up to date) we only merge working code (built) so the latest version of the code will be on github the server is deployed is heroku (last iteration will be moved to permanent Domain) the DB itself is deployed In mLabs more description and links in the future. (it is a mobile application we need discuss deployment with our mentor).
