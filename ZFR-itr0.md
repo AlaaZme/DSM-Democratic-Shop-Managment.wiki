@@ -6,6 +6,7 @@
   - Products outline (skelaton).
   - Create initial server.
   - login (insure server working properly)
+  - divide work into iterations
   
 ## Task Management
 * [Product Backlog](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?utf8=%E2%9C%93&q=label%3ABacklog%20is%3AOpen%20)
