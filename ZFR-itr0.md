@@ -5,7 +5,7 @@
   - learn Development needed tools/language fundamentals.
   - Products outline (skelaton).
   - Create initial server.
-  - login (insure server working properly)
+  - login / register
   - divide work into iterations
   
 ## Task Management
