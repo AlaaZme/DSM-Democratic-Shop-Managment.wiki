@@ -19,3 +19,12 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 
 •	View products that been promoted and vote on them.
 
+
+
+***
+| | Capability | Capability Description | Risk Level |
+| ------------- | ------------- | ------------- | ------------- |
+| 1  | Add new volunteer  | the system's admin will have the capability to add new volunteers with certain authorizations  | critical |
+| 2  | Manage products  | Adding or removing a product from the store.  | high  |
+| 3  | Persistent Database   | One of the primary requirements of the client is the ability to store & manipulate data  | medium  |
+| 4  | Sign-up and Log-In system   | The app is intended for the use of only the organization's volunteers, thus requires user verification  | high  |
