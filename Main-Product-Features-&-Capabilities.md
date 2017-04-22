@@ -1,6 +1,7 @@
 ## Main Product Features :
 #### 1.	Sign in to the dashboard as an admin
 The volunteers coordinator will be able to sign in to the service dashboard with supreme permissions. The admin dashboard view will supply a dedicated features that includes:
+
 •	Add, Edit or delete a volunteer to/from the DB and specify it's specializations.
 
 •	Accept or decline a product that has been promoted by a volunteer to be in the store shelves.
