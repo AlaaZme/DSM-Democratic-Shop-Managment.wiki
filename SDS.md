@@ -11,7 +11,7 @@
 - [[Initial Test Plan]]
 
 # Introduction Document Goals
-This document will outline in detail the software architecture and design for the Project 'DSM' (Democratic Shop Managment) android web application. This document will provide several views of the system's design in order to facilitate communication and understanding of the system. It intends to capture and convey the significant architectural and design decisions that have been made for this project
+This document will outline in detail the software architecture and design for the Project 'DSM' (Democratic Shop Managment) Native application. This document will provide several views of the system's design in order to facilitate communication and understanding of the system. It intends to capture and convey the significant architectural and design decisions that have been made for this project
 
 # Main Product Features & Capabilities
 
