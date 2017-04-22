@@ -10,19 +10,13 @@
 - [[Non-functional Requirements]]
 - [[Initial Test Plan]]
 
-# Introduction Document Goals
+## Introduction Document Goals
 This document will outline in detail the software architecture and design for the Project 'DSM' (Democratic Shop Managment) Native application. This document will provide several views of the system's design in order to facilitate communication and understanding of the system. It intends to capture and convey the significant architectural and design decisions that have been made for this project
 
-# Main Product Features & Capabilities
+## Main Product Features & Capabilities
 
-# Related Documentation
+## Related Documentation
 - [Risk Management](./inception#risk-management)
 - [[user manual]]
 - [[SDS Review Summary]]
 
-
-
-Write a small message here explaining this change. (Optional)
-Save Page
-Contact GitHub API Training Shop Blog About
-© 2017 GitHub, Inc. Terms Privacy Security Status Help
