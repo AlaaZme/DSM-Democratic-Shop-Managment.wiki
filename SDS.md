@@ -1,14 +1,11 @@
 # SDS - Software Design Specification
-- [Introduction Document Goals]
-- [Main Product Features & Capabilities]
-- [Related Documentation]
-- [UML Modeling]
-   Deployment Diagram
-   CRC Cards & Class Diagrams
-   Sequence & State Diagrams
-- [Persistence]
-- [Non-functional Requirements]
-- [Initial Test Plan]
+- [[Introduction Document Goals]]
+- [[Main Product Features & Capabilities]]
+- [[Related Documentation]]
+- [[UML Modeling]]   * Deployment Diagram   * CRC Cards & Class Diagrams   * Sequence & State Diagrams
+- [[Persistence]]
+- [[Non-functional Requirements]]
+- [[Initial Test Plan]]
 
 ## Introduction Document Goals
 
