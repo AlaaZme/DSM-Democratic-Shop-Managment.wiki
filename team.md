@@ -33,7 +33,7 @@ The client is a non-profit organization called: "bshutaf" <br>
   - Azreli college of engineering  <br>
 
 # Team values
-###1. Simplicity:
+### 1. Simplicity:
  We will do what is needed and asked for, but no more. This will maximize the value created for the investment made to date. We will take small simple steps to our goal and mitigate failures as they happen. We will create something we are proud of, but wont be maintaining  it. 
 
 ### 2. Communication:
