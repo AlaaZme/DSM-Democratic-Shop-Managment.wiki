@@ -1,4 +1,4 @@
-- [[Introduction Document Goals]]
+- [[Introduction Document Goals|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#introduction-document-goals]]
 - [[Main Product Features & Capabilities]]
 - [[Related Documentation]]
 - [[UML Modeling]]  
