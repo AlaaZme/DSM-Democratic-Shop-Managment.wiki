@@ -56,7 +56,8 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 ![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/nomnoml%20(3).png)
 ### Sequence Daiagram
 
-
+### State Daiagram
+![](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/SDS/State%20Daiagram%20(2).png)
 ### Non-functional Requirements
 - The system is a mobile cross platform system, as required.
 - Only admin creates users
