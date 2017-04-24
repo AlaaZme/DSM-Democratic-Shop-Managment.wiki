@@ -1,0 +1,1 @@
+![Presistance daiagram](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/SDS/Presistance.png)
