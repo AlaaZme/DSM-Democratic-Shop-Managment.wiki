@@ -2,12 +2,12 @@
 - [[Main Product Features & Capabilities|Main Product Features & Capabilities|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#products-capabilities ]]
 - [[Related Documentation|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#related-documentation]]
 - [[UML Modeling|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#uml-modeling]]  
-   - [[Deployment Diagram]]
-   - [[CRC Cards & Class Diagrams]] 
-   - [[Sequence & State Diagrams]]
-- [[Persistence]]
-- [[Non-functional Requirements]]
-- [[Initial Test Plan]]
+   - [[Deployment Diagram|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#deployment-daiagram]]
+   - [[CRC Cards & Class Diagrams|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#class-daiagram]] 
+   - [[Sequence & State Diagrams|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#sequence-daiagram]]
+- [[Persistence| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#presistance-daiagram]]
+- [[Non-functional Requirements| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#non-functional-requirements]]
+- [[Initial Test Plan| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#initial-test-plan]]
 
 ## Introduction Document Goals
 This document will outline in detail the software architecture and design and be guideline to the implementation of our product, for the Project 'DSM - Beshutaf' is a cross platfrom mobile application. This document will provide several views of the system's design in order to facilitate communication and understanding of the system. It intends to capture and convey the significant architectural and design decisions that have been made for this project.
