@@ -68,3 +68,16 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 - Unique key Phone Number
 - Login connection will not take more than 6 Seconds
 
+### Initial Test Plan
+-	Create Product Release.
+-	Trivial functionality testing
+-	Login
+-	Create/Edit/Delete User 
+-	Create new Product
+-	Product comment
+-	Send push notification 
+-	View schedule
+-	View Volunteers
+-	Make sure all page redirection and links working
+-	Fetch Facebook post
+-	Product status changes
