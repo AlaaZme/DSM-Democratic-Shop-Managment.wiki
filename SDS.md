@@ -76,19 +76,41 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 ## UML Modeling
 
 ### Deployment Daiagram
+**The Deployment Diagram Purpose:** The Deployment Diagram Purpose: to show what hardware components ("nodes") exist, what software components ("artifacts") run on each node, and how the different pieces are connected.
+
+
 ![deployment diagram](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/diagrams/deployment%20digram.png)
 
 ### Class Diagram
+**Class Diagram Purpose:** a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.
+
+
 ![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/nomnoml%20(3).png)
+
 ### CRC Diagram
+**CRC Diagram Purpose:** It focuses us, as designers, on the essentials of the class and prevents us from getting into its details and implementation at a time when such detail is probably counter-productive. It also discourages giving the class too many responsibilities.
 ![crc cards](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/diagrams/crc%20cards.png)
 
 ### Sequence Daiagram
+**Sequence Diagram Purpose:** an interaction diagram that shows how processes operate with one another and in what order.
+
+
 ![sequence daiagram](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/diagrams/sequence%20diagram.png)
+
 ### State Daiagram
+**State Diagram Purpose:** a type of diagram used to describe the behavior of systems.
+
+
 ![](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/SDS/State%20Daiagram%20(2).png)
+
 ## presistance Daiagram
+**The Renovations data will be saved in a Mongo database structured in following collections:**
+
+
 ![Presistance daiagram](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/SDS/Presistance.png)
+
+
+
 ### Non-functional Requirements
 - The system is a mobile cross platform system, as required.
 - Only admin creates users
