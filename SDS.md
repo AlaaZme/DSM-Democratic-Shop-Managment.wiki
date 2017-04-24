@@ -54,3 +54,39 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 -| 2  | Manage products  | Adding or removing a product from the store.  | Medium |
 -| 3  | Persistent Database   | One of the primary requirements of the client is the ability to store & manipulate data  | medium  |
 -| 4  | Sign-up and Log-In system   | The app is intended for the use of only the organization's volunteers, thus requires user verification  | high  |
+
+## UML Modeling
+
+## Deployment Daiagram
+
+## Class Daiagram
+![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/nomnoml%20(3).png)
+## Sequence Daiagram
+
+## Persistence and Web Deployment
+
+
+### Non-functional Requirements
+-	The system is a mobile cross platform system, as required.
+
+-	Only admin creates users
+
+-	REST API 
+
+-	Product usage language in Hebrew  
+
+-	Unique key Phone Number
+
+-	Login connection will not take more than 6 Seconds
+
+|   | Risk | Severity | probability |Response |
+|---|------|----------|---|-------|
+| 1 | IOS Release | 3 | 3  | Build a modular system that will adapt to changes |
+| 2 | Compatibility with DB  | 2 | 1 |Diversity will help us overcome problems |
+| 3 | Lack of Time| 3 | 2 | sort features by Priorities and develop in release cycles |
+| 4 | New Team | 1| 2 |Diversity will help us overcome problems |
+| 5 | Time estimation goes wrong | 3 | 1 | the last two weeks not iteration planned for this purpose |
+| 6 | Reallocate DB issues | 3 | 2 | Use Variables for Server Address Not strings & use version control for sync|
+| 7 | Link changes | 3 | 2 | Easily changes links in code |
+| 8  |Server storage capabilities to store images  takes lot of space | 3 | 2 | The Client already has a paid Domain  |
+| 9 | team collabaration| 2 | 2 | Divide mission by skill and prefrence |
