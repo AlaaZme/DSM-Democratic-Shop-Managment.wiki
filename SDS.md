@@ -14,15 +14,40 @@ This document will outline in detail the software architecture and design and be
 
 ## Products capabilities 
 -	login and registration system
+
+     Risk : A user is regestered with wrong authentication so he could do thing he is not supposed to
+
 -	Add/edit/delete Volunteer
+
+     Risk : Adding and deleting volunteers is an admin only feature
+
 -	Push notifications
+
+     Risk : Only an admin can send push notifications
+
 -	Suggest a product to be sold
+
+     Risk : anyone can suggest a product to be sold even suppliers
+
 -	Connect to client's forum
+
+     Risk : any USER(admin/volunteer) can access the client's forum
+
 -	View all suggested products
+
+     Risk : anyone can view suggested products
+
 -	Vote on suggested products
+
+     Risk : anyone can vote on a suggested product
+
 -	Comment on suggested products
+
+     Risk : anyone can comment on a suggested product
+
 -	View  Work schedule
--	Database that includes all users and product data
+
+     Risk : any admin or volunteer can view the work schedule
 
 ## Main Product Features 
 **1.	Sign in to the dashboard as an admin.**
