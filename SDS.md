@@ -76,11 +76,15 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 ## UML Modeling
 
 ### Deployment Daiagram
+![deployment diagram](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/diagrams/deployment%20digram.png)
 
-### Class Daiagram
+### Class Diagram
 ![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/nomnoml%20(3).png)
-### Sequence Daiagram
+### CRC Diagram
+![crc cards](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/diagrams/crc%20cards.png)
 
+### Sequence Daiagram
+![sequence daiagram](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/diagrams/sequence%20diagram.png)
 ### State Daiagram
 ![](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/SDS/State%20Daiagram%20(2).png)
 ## presistance Daiagram
