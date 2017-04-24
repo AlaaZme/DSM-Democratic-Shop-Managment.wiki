@@ -3,7 +3,7 @@
 - [[Related Documentation|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#related-documentation]]
 - [[UML Modeling|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#uml-modeling]]  
    - [[Deployment Diagram|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#deployment-daiagram]]
-   - [[CRC Cards & Class Diagrams|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#class-daiagram]] 
+   - [[CRC Cards & Class Diagrams|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#class-diagram]] 
    - [[Sequence & State Diagrams|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#sequence-daiagram]]
 - [[Persistence| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#presistance-daiagram]]
 - [[Non-functional Requirements| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/SDS#non-functional-requirements]]
