@@ -1,4 +1,3 @@
-## Risk managment
 
 |   | Risk | Severity | probability |Response |
 |---|------|----------|---|-------|
