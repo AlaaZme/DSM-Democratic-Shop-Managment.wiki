@@ -2,7 +2,7 @@
 
 
 # User Manual
--Download the product from Play store double click it, automatically get installed on the device you must have a username to login ! cannot standalone register admin creates user for you.
+- Download the product from Play store double click it, automatically get installed on the device you must have a username to login ! cannot standalone register admin creates user for you.
 
 - It is a mobile application usage : click on the menu tab it opens navigation menu choose your operation and have fun!
 
