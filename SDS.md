@@ -62,7 +62,5 @@ The following diagram illustrates the adding of a new Product through the DB to 
 | 8  |Server storage capabilities to store images  takes lot of space | 3 | 2 | The Client already has a paid Domain  |
 | 9 | team collabaration| 2 | 2 | Divide mission by skill and prefrence |
 # Related Documentation
-- [Risk Management](./inception#risk-management)
 - [[user manual]]
 - [[SDS Review Summary]]
-sadasd
