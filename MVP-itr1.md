@@ -32,6 +32,9 @@ We conduct weekly telephone meetings and monthly frontal meetings.
 
 <h1>Finished until now:</h1>
 <ul>
+<li>US1. As a Volunteer I can log into the application.</li>
+<li>US6. As a Volunteer I can click on suggest a product to suggest a new product for the shop.</li>
+<li>US7. As a Volunteer I can click on suggest a product to suggest a new product for the shop.</li>
 
 </ul>
 
