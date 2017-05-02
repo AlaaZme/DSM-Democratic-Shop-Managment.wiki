@@ -12,3 +12,7 @@ The main goal of the iteration is to start creating a Suggest Product Page In th
 - [ ] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/17">suggest product list</a><br>
 - [ ] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/21">add product to the list</a><br>
 - [ ] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/34">make the like button</a><br>
+<h1>Retro prespective - goals and results:</h1>
+
+<h1>Roles:</h1>
+Master SCRUM, Team
