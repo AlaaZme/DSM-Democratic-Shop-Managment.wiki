@@ -20,6 +20,9 @@ The main goal of the iteration is to start creating a Suggest Product Page In th
 </ul>
 <h1>Roles:</h1>
 Master SCRUM, Team
+<h1>Issue Management:</h1>
+<li><a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/projects/1">Issue Board</a><li>
+<li><a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?q=is%3Aopen+is%3Aissue+milestone%3Aitr1-MVP">Iteration 1 Issues</a></li>
 <h1>MVP</h1>
 
 We implemented the user authentication ,we also finished the suggest product main page as well as the ability to add suggested products we currently still have the like button to be implemented but eventually we still have to for that
