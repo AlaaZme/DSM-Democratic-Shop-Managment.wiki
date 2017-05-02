@@ -16,3 +16,24 @@ The main goal of the iteration is to start creating a Suggest Product Page In th
 
 <h1>Roles:</h1>
 Master SCRUM, Team
+<h1>MVP</h1>
+
+We implemented the user authentication ,we also finished the suggest product main page as well as the ability to add suggested products we currently still have the like button to be implemented but eventually we still have to for that
+We Also included registration form. 
+We added server side framework to support client GET/POST requests.
+
+<h1>Client connections:</h1>
+
+We conduct weekly telephone meetings and monthly frontal meetings.
+
+<h1>Finished until now:</h1>
+
+
+
+<h1>Iteration Conclusion:</h1>
+
+Team works very well together, has a Whatsapp group and Gitter, where all the members are always being connected and updated.
+
+<h1>Next iteration</h1>
+
+<a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/Iteration-2">Iteration 2</a>
