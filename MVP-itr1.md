@@ -1,12 +1,12 @@
 
  # MVP - iteration 1 
  The main goal of the iteration is to start creating a Suggest Product Page In the app and make the user authentication:
--<ul> 
-- <li>Make and Design list of suggested products</li>
--<li>implement a like button for each of the suggested products </li>
--<li>add a product to the list</li>
--<li>user authentication</li>
--</ul>
+<ul> 
+ <li>Make and Design list of suggested products</li>
+<li>implement a like button for each of the suggested products </li>
+<li>add a product to the list</li>
+<li>user authentication</li>
+</ul>
 
 - [x] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/23">user authentication</a><br>
 - [x] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/17">suggest product list</a><br>
