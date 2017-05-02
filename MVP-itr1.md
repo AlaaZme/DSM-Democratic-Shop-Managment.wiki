@@ -13,7 +13,11 @@ The main goal of the iteration is to start creating a Suggest Product Page In th
 - [x] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/21">add product to the list</a><br>
 - [ ] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/34">make the like button</a><br>
 <h1>Retro prespective - goals and results:</h1>
-
+ <ul>
+<li>we now have a user authentication page fully tested and working</li>
+<li>we have a suggest product page along with add a product tested and working</li>
+<li></li>
+</ul>
 <h1>Roles:</h1>
 Master SCRUM, Team
 <h1>MVP</h1>
@@ -27,7 +31,9 @@ We added server side framework to support client GET/POST requests.
 We conduct weekly telephone meetings and monthly frontal meetings.
 
 <h1>Finished until now:</h1>
+<ul>
 
+</ul>
 
 
 <h1>Iteration Conclusion:</h1>
