@@ -35,7 +35,7 @@ We conduct weekly telephone meetings and monthly frontal meetings.
 <li>US1. As a Volunteer I can log into the application.</li>
 <li>US6. As a Volunteer I can click on suggest a product to suggest a new product for the shop.</li>
 <li>US7. As a Volunteer I can click on suggest a product to suggest a new product for the shop.</li>
-
+<li>US12. As a Shift manager I can create new users.</li>
 </ul>
 
 
