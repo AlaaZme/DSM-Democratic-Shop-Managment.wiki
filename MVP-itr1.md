@@ -19,7 +19,7 @@ The main goal of the iteration is to start creating a Suggest Product Page In th
 
 </ul>
 <h1>Some Pictures of What did we implement</h1>
-
+<img src="http://imgur.com/a/rQsix>
 <h1>Roles:</h1>
 Master SCRUM, Team
 <h1>Issue Management:</h1>
