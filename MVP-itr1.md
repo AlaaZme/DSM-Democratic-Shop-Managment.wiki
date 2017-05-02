@@ -1,13 +1,12 @@
-![](https://image.ibb.co/dA9V0k/login.png)# MVP - iteration 1
+# MVP - iteration 1 
 The main goal of the iteration is to start creating a Suggest Product Page In the app and make the user authentication:
-<ul>
+<ul> 
  <li>Make and Design list of suggested products</li>
 <li>implement a like button for each of the suggested products </li>
 <li>add a product to the list</li>
 <li>user authentication</li>
 </ul>
-<h1>Related Issues/Tasks</h1>
-
+<h1>Related Issues/Tasks</h1> 
 - [x] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/23">user authentication</a><br>
 - [x] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/17">suggest product list</a><br>
 - [x] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/21">add product to the list</a><br>
@@ -19,7 +18,9 @@ The main goal of the iteration is to start creating a Suggest Product Page In th
 
 </ul>
 <h1>Some Pictures of What did we implement</h1>
-![](https://image.ibb.co/dA9V0k/login.png)
+<img src=" https://image.ibb.co/dA9V0k/login.png>
+
+
 <h1>Roles:</h1>
 Master SCRUM, Team
 <h1>Issue Management:</h1>
