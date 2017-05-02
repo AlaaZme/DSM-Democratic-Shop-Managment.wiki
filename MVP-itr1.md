@@ -16,12 +16,12 @@ The main goal of the iteration is to start creating a Suggest Product Page In th
  <ul>
 <li>we now have a user authentication page fully tested and working</li>
 <li>we have a suggest product page along with add a product tested and working</li>
-<li></li>
+
 </ul>
 <h1>Roles:</h1>
 Master SCRUM, Team
 <h1>Issue Management:</h1>
-<li><a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/projects/1">Issue Board</a><li>
+<li><a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/projects/1">Issue Board</a></li>
 <li><a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?q=is%3Aopen+is%3Aissue+milestone%3Aitr1-MVP">Iteration 1 Issues</a></li>
 <h1>MVP</h1>
 
