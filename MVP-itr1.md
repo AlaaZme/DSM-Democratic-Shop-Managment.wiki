@@ -18,6 +18,8 @@ The main goal of the iteration is to start creating a Suggest Product Page In th
 <li>we have a suggest product page along with add a product tested and working</li>
 
 </ul>
+<h1>Some Pictures of What did we implement</h1>
+
 <h1>Roles:</h1>
 Master SCRUM, Team
 <h1>Issue Management:</h1>
