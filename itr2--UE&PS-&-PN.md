@@ -52,16 +52,16 @@ Total: 75 points
 #### Push Notification
 <img width="200px" src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-00.png"/> <br>
 #### Admin's Panel
-<img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-43.png"/> <br>
+<img width="200px" src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-43.png"/> <br>
 
 ## User Edit And Delete
-<img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-59.png"/> <br>
+<img width="200px" src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-59.png"/> <br>
 
 
 #### Suggest Product Pending List
-<img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-46-08.png"/> <br>
-<img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-46-22.png"/> <br>
-<img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-46-28.png"/> <br>
+<img width="200px" src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-46-08.png"/>
+<img width="200px" src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-46-22.png"/>
+<img width="200px" src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-46-28.png"/> <br>
 
 ## Iteration Conclusion
 
