@@ -1,26 +1,58 @@
 
+![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/imageedit_14_6936051189.gif)
  # MVP - iteration 1 
+
+# Iteration Goals
  The main goal of the iteration is to start creating a Suggest Product Page In the app and make the user authentication:
 <ul> 
  <li>Make and Design list of suggested products</li>
 <li>implement a like button for each of the suggested products </li>
 <li>add a product to the list</li>
-<li>user authentication</li>
+<li>user authentication</li> 
+</ul>    
+<h1>Finished until now:</h1>
+<ul>
+<li>US1. As a Volunteer I can log into the application.</li>
+<li>US6. As a Volunteer I can click on suggest a product to suggest a new product for the shop.</li>
+<li>US7. As a Volunteer I can click on suggest a product to suggest a new product for the shop.</li>
+<li>US12. As a Shift manager I can create new users.</li>
 </ul>
 
+
+##  Completed
 - [x] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/23">user authentication</a><br>
 - [x] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/17">suggest product list</a><br>
 - [x] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/21">add product to the list</a><br>
-- [ ] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/34">make the like button</a><br>
+- [x] <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues/34">make the like button</a><br>
 <h1>Retro prespective - goals and results:</h1>
  <ul>
-<li>we now have a user authentication page fully tested and working</li>
-<li>we have a suggest product page along with add a product tested and working</li>
-
+<li> User authentication + encryption page fully tested and working</li>
+<li> Suggest product list shows all suggested product</li>
+<li> Add new product to suggested list</li>
+<li> like and comment on suggested product</li>
 </ul>
-<h1>Some Pictures of What did we implement</h1>
-- ![](https://image.ibb.co/dA9V0k/login.png)
+# Images    
+ 
+## Before Iteration       
 
+![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/it1b4.png)
+## After Iteration
+                                    
+![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/itr1aftr.png)
+
+# Progress so far
+## suggest product:
+<img width="300" src="https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/Screenshot_2017-05-18-14-57-10.png"> </img> 
+<img width="300" src="https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/Screenshot_2017-05-18-14-56-44.png"> </img>
+
+## User authentication :
+
+ ### - the user authentication uses encryption for password                  
+ ### - and generated a random token to each user for authenticating against DB              
+<br>     
+
+   
+![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/authen.png)
 
 <h1>Roles:</h1>
 Master SCRUM, Team
@@ -36,20 +68,13 @@ We added server side framework to support client GET/POST requests.
 <h1>Client connections:</h1>
 
 We conduct weekly telephone meetings and monthly frontal meetings.
-
-<h1>Finished until now:</h1>
-<ul>
-<li>US1. As a Volunteer I can log into the application.</li>
-<li>US6. As a Volunteer I can click on suggest a product to suggest a new product for the shop.</li>
-<li>US7. As a Volunteer I can click on suggest a product to suggest a new product for the shop.</li>
-<li>US12. As a Shift manager I can create new users.</li>
-</ul>
+in addition to constant communication via emails.
 
 
 <h1>Iteration Conclusion:</h1>
 
-Team works very well together, has a Whatsapp group and Gitter, where all the members are always being connected and updated.
+Team works very well together, has a Whatsapp group and Gitter, where all the members are always being connected and updated all members showing positive enthusiasm and working good and in sync.
 
 <h1>Next iteration</h1>
 
-<a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/Iteration-2">Iteration 2</a>
+<a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/itr2--UE&PS-&-PN">Iteration 2</a>
