@@ -1,5 +1,5 @@
-#Iteration 2 - Client  UE&PS & PN
-##iteration goals
+# Iteration 2 - Client  UE&PS & PN
+## iteration goals
 
 * Allow Admin to Delete User. 
 * Allow Admin to Edit User.
@@ -8,12 +8,12 @@
 
 
 
-##Main issues
+## Main issues
 
 * [Issues](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/milestone/3)
 
 
-##Iteration Roles
+## Iteration Roles
 * We will split the work among 3 teams:
  * <font color='red'>Suggest Product</font>: ahmad sabbah,mustafa abudalu - will work on suggest product pending list. 
  * <font color='blue'>User edit and delete</font>: ala Daoud - user edit and delete. 
