@@ -19,19 +19,19 @@
  * <font color='blue'>User edit and delete</font>: ala Daoud - user edit and delete. 
  * <font color='green'>Push Notification</font>: zohde and khalid will work on push notification
 
-##Points Summary
+## Points Summary
  
-####Team Suggest Product
+#### Team Suggest Product
 * Adding suggest product list to admin page - 10 points
 * when the user clicks it goes directly to the pending list - 5 points
 * Implement validation functionality before saving options to DB - 15 points
 
-####Team User edit and delete
+#### Team User edit and delete
 * create Admin user delete - 5 point
 * Create Admin user edit - 10 points  
 
 
-####Team Push Notifications
+#### Team Push Notifications
 * Connect to OneSignal push notifaction server:15 points
 * add the users to the onesignal server:15 points
 
@@ -40,30 +40,30 @@ Total: 75 points
 ** Completed: 75 **
 
 
-##Testing
+## Testing
 * Create 500 users edit 50 of them then delete all of them
 * Create 100 products and approve them from the pending list
 * send push notification to 10 devices
 
 
-####User Edit And Delete Page
+#### User Edit And Delete Page
 * [QUnit](http://bookme.myweb.jce.ac.il/wp-content/plugins/wp_book_me/public/test.html)
 
-####Push Notification
+#### Push Notification
 <img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-00.png"/> <br>
-####Admin's Panel
+#### Admin's Panel
 <img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-43.png"/> <br>
 
-##User Edit And Delete
+## User Edit And Delete
 <img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-59.png"/> <br>
 
 
-####Suggest Product Pending List
+#### Suggest Product Pending List
 <img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-46-08.png"/> <br>
 <img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-46-22.png"/> <br>
 <img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-46-28.png"/> <br>
 
-##Iteration Conclusion
+## Iteration Conclusion
 
 * Iteration 2 goals are finished, we did everything.
 * Everything works as expected and we are now moving to iteration 3
@@ -71,5 +71,5 @@ Total: 75 points
 
 
 
-##Next Iteration
+## Next Iteration
 * [Iteration 3](https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/itr3---UL&FBP)
