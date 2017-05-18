@@ -50,7 +50,7 @@ Total: 75 points
 * [QUnit](http://bookme.myweb.jce.ac.il/wp-content/plugins/wp_book_me/public/test.html)
 
 #### Push Notification
-<img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-00.png"/> <br>
+<img width="200px"src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-00.png"/> <br>
 #### Admin's Panel
 <img src="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/Screenshot_2017-05-18-14-44-43.png"/> <br>
 
