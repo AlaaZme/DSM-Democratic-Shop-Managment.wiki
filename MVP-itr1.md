@@ -1,6 +1,20 @@
 
 ![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/imageedit_14_6936051189.gif)
  # MVP - iteration 1 
+## content table
+- [[Document Goals|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Iteration-Goals]]
+- [[Finished until now|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Finished-until-now]]
+- [[Retro prespective - goals and results|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Retro prespective---goals-and-results]]
+- [[Task-Management|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Task-Management]]  
+   - [[Issue Management|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Issue-Management:]]
+   - [[back log & sprint|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#back-log-missions-and-sprint-images]] 
+
+- [[Progress so far| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Progress-so-far]]
+- [[Client connections and feedback| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Client-connections-and-feedback]]
+- [[Iteration Conclusion| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Iteration-Conclusion]]
+
+
+
 
 # Iteration Goals
  The main goal of the iteration is to start creating a Suggest Product Page In the app and make the user authentication:
