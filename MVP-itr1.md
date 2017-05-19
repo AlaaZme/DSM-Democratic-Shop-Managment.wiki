@@ -10,7 +10,7 @@
    - [[back log & sprint|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#back-log-missions-and-sprint-images]] 
 
 - [[Progress so far| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#progress-so-far]]
-- [[Client connections and feedback| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#client-connections-and-feedback]]
+- [[Client connections and feedback|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#client-connections-and-feedback]]
 - [[Iteration Conclusion| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#iteration-conclusion]]
 
 
