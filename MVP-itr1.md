@@ -31,17 +31,37 @@
 <li> Add new product to suggested list</li>
 <li> like and comment on suggested product</li>
 </ul>
-# Images    
- 
-## Before Iteration       
+
+ ## Task Management
+<h3>Issue Management:</h3>
+<li><a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/projects/1">Issue Board</a></li>
+<li><a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?q=is%3Aopen+is%3Aissue+milestone%3Aitr1-MVP">Iteration 1 Issues</a></li>
+
+<h2>back log missions and sprint images</h2>               
+                         
+![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/Screenshot%20(216).png)
+
+##  Iteration Planning     
 
 ![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/it1b4.png)
-## After Iteration
-                                    
+
+## After Completion                                   
 ![](https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/itr1aftr.png)
 
 # Progress so far
+link to download the apk <a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/blob/master/Docs/android-debug.apk"> Download </a>                             
+login pages - fully functional deployed in server               
+### use following credentials to log in 
+- User Name  :   "Guest"              
+- Password   :   "guest"                
+ 
+<img width="300" src="https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/Screenshot_2017-05-19-19-24-52.png"> </img> 
+
 ## suggest product:
+ - the suggest product connected to the DSM nodejs server,         
+  after each addition the DB gets updated  
+ - delete a product - connected to DB
+ - show all the products in the DB in the application       
 <img width="300" src="https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/Screenshot_2017-05-18-14-57-10.png"> </img> 
 <img width="300" src="https://raw.githubusercontent.com/AlaaZme/DSM-Democratic-Shop-Managment/master/Docs/itr1/Screenshot_2017-05-18-14-56-44.png"> </img>
 
@@ -56,24 +76,27 @@
 
 <h1>Roles:</h1>
 Master SCRUM, Team
-<h1>Issue Management:</h1>
-<li><a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/projects/1">Issue Board</a></li>
-<li><a href="https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/issues?q=is%3Aopen+is%3Aissue+milestone%3Aitr1-MVP">Iteration 1 Issues</a></li>
-<h1>MVP</h1>
 
 We implemented the user authentication ,we also finished the suggest product main page as well as the ability to add suggested products we currently still have the like button to be implemented but eventually we still have to for that
 We Also included registration form. 
 We added server side framework to support client GET/POST requests.
 
-<h1>Client connections:</h1>
+<h1>Client connections and feedback </h1>
 
-We conduct weekly telephone meetings and monthly frontal meetings.
-in addition to constant communication via emails.
+the client was impressed by the current progress so far                          
+they loved all the details no **no changes were asked**                
+was enthusiastic about  BETA release so we added                     
+a BETA date between -- 1/6  till  10/6 ==> beta release                     
+- general connections                    
+We conduct weekly telephone meetings and monthly frontal meetings.                   
+in addition to constant communication via emails.                   
 
 
 <h1>Iteration Conclusion:</h1>
 
-Team works very well together, has a Whatsapp group and Gitter, where all the members are always being connected and updated all members showing positive enthusiasm and working good and in sync.
+Team works very well together, and  the missions are done faster and smoother than expected                     
+ has a Whatsapp group and Gitter, where all the members are always being connected               
+and updated all members showing positive enthusiasm and working good and in sync.               
 
 <h1>Next iteration</h1>
 
