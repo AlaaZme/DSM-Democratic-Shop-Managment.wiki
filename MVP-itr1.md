@@ -6,7 +6,7 @@
 - [[Finished until now|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Finished-until-now]]
 - [[Retro prespective - goals and results|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Retro prespective---goals-and-results]]
 - [[Task-Management|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Task-Management]]  
-   - [[Issue Management|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Issue-Management:]]
+   - [[Issue Management|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Issue-Management]]
    - [[back log & sprint|https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#back-log-missions-and-sprint-images]] 
 
 - [[Progress so far| https://github.com/AlaaZme/DSM-Democratic-Shop-Managment/wiki/MVP-itr1#Progress-so-far]]
