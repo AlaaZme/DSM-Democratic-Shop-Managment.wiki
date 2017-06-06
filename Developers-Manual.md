@@ -29,5 +29,9 @@ Type: “Ionic android build” / “Ionic ios build” -- for release “Ionic 
 
 
 ### Third party API
-- Facebook groups API. (posts)
+#### Facebook groups API. 
+- posts
+
+#### One signal API
+- push notification
 
