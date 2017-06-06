@@ -26,3 +26,8 @@ Type: “Ionic android build” / “Ionic ios build” -- for release “Ionic 
 •	BUG: there will be in the github a project tab upon entry will see all bug listed in the bug column as well as done part and in progress ** in order to work on it assign yourself ** and good luck.
 
 [link to view](https://drive.google.com/open?id=1Z1UlJhUhv6W3-hkITr32saXb5htyC_5yAbr0Dpc2I30)
+
+
+### Third party API
+- Facebook groups API. (posts)
+
