@@ -27,6 +27,9 @@ Type: “Ionic android build” / “Ionic ios build” -- for release “Ionic 
 
 [link to view](https://drive.google.com/open?id=1Z1UlJhUhv6W3-hkITr32saXb5htyC_5yAbr0Dpc2I30)
 
+### Technologies
+#### JavaScript
+- Web sockets
 
 ### Third party API
 #### Facebook groups API. 
