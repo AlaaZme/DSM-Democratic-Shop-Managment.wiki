@@ -12,6 +12,15 @@
 ## Testing
 * Create apk file and manualy testing everything so there is no errors
 * Testing DB after transfer and new apk
+##Points Summary
+* Create apk file 5 points
+* Test the apk file 5 points
+* Move the server to the company 20 points
+* Move the database to the company server 20 points
+
+*We have finished all the iteration 
+
+*Completed (50) out of 50
 
 ## Iteration Conclusion
 
