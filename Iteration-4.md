@@ -12,6 +12,8 @@
 ## Testing
 * Create apk file and manualy testing everything so there is no errors
 * Testing DB after transfer and new apk
+
+
 ##Points Summary
 * Create apk file 5 points
 * Test the apk file 5 points
