@@ -14,7 +14,7 @@
 * Testing DB after transfer and new apk
 
 
-##Points Summary
+## Points Summary
 * Create apk file 5 points
 * Test the apk file 5 points
 * Move the server to the company 20 points
