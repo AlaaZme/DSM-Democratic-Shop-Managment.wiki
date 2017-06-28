@@ -16,6 +16,7 @@
 ## Iteration Conclusion
 
 * Iteration 4 goals are finished and the apk is running slick
+* Finally We are done with the project!!
 
 
 # Project Summary
